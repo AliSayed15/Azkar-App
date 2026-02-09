@@ -1,0 +1,18 @@
+# إعدادات الـ Analyzer لمشروع Flutter
+# الهدف: تقليل التحذيرات الغير ضرورية (زي النصوص الطويلة أو التعليقات المكررة)
+
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  errors:
+    lines_longer_than_80_chars: ignore   # تجاهل التحذير عن طول السطر
+    unnecessary_string_escapes: ignore   # تجاهل التحذير عن النصوص الطويلة أو الرموز
+    todo: ignore                         # تجاهل التحذيرات الخاصة بـ TODO
+    prefer_single_quotes: ignore
+
+linter:
+  rules:
+    avoid_print: false                   # السماح باستخدام print
+    prefer_single_quotes: true           # يفضل استخدام ' بدل "
+    constant_identifier_names: false     # تجاهل التحذير عن أسماء الـ constants
+    non_constant_identifier_names: false # تجاهل التحذير عن أسماء المتغيرات
