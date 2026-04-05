@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:azkar_app/data/adhkar_data.dart';
-import 'package:azkar_app/features/azkar/models/detailed_zekr.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 class GeneralAzkarPage extends StatefulWidget {
@@ -125,7 +124,9 @@ class _GeneralAzkarPageState extends State<GeneralAzkarPage> {
                           ElevatedButton(
                             style: ElevatedButton.styleFrom(
                               backgroundColor: current >= zekr.count
-                                  ? Colors.green.shade400 // لون مختلف عند الاكتمال
+                                  ? Colors
+                                        .green
+                                        .shade400 // لون مختلف عند الاكتمال
                                   : const Color(0xFF01565D),
                               foregroundColor: Colors.white,
                               shape: RoundedRectangleBorder(
@@ -142,8 +143,10 @@ class _GeneralAzkarPageState extends State<GeneralAzkarPage> {
                           ),
                           const SizedBox(width: 8),
                           IconButton(
-                            icon: const Icon(Icons.refresh,
-                                color: Color(0xFF01565D)),
+                            icon: const Icon(
+                              Icons.refresh,
+                              color: Color(0xFF01565D),
+                            ),
                             onPressed: () => reset(zekr.id),
                           ),
                         ],
